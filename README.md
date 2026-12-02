@@ -1,26 +1,40 @@
-# Programación en Python - 1º DAM
+<p align="center">
+  <img src="docs/assets/header.svg" alt="Python Programming: Programming, 1st year of DAM, Python" width="100%">
+</p>
 
-Repositorio dedicado a las prácticas, ejercicios, Unidades de Trabajo (UT) y proyectos desarrollados en el lenguaje Python dentro del módulo de Programación de 1º de DAM (Desarrollo de Aplicaciones Multiplataforma).
+<p align="center"><b>Practicals, exercises and projects in Python for the Programming module.</b></p>
 
-## 📁 Estructura del Repositorio
+1st year of DAM (Multiplatform Application Development). The repository follows the official work units (UT) and learning blocks.
 
-El contenido se organiza de manera modular por unidades y bloques de aprendizaje oficiales:
+---
 
-* **`ut01-introduccion-a-python-y-tipos-de-datos/`**: Sintaxis básica, variables, tipos de datos primitivos, operadores aritméticos, entrada/salida por teclado (`input`/`print`), manipulación avanzada de cadenas (*strings*, *slicing*, métodos) y ejercicios prácticos de examen.
-* **`ut02-estructuras-condicionales/`**: Estructuras de control de flujo condicionales (`if`, `elif`, `else`) para la toma de decisiones lógicas.
-* **`ut03-colecciones-y-estructuras-de-datos/`**: Teoría, guías de estudio y proyectos prácticos sobre colecciones en Python (Listas, Tuplas, Sets y Diccionarios), algoritmos de conteo, flujos de datos y proyectos como *Fake News Detector*, *Social Media Analytics* y recomendadores.
-* **`ut04-programacion-orientada-a-objetos-y-modulos/`**: Programación Orientada a Objetos (POO), definición de clases, constructores, atributos, métodos, módulos, paquetes y proyectos empaquetados (`proyecto-biblioteca`, `proyecto-tienda`, etc.).
-* **`ut05-operaciones-de-entrada-y-salida/`**: Gestión y procesamiento de operaciones de entrada y salida de datos.
-* **`ut06-bases-de-datos-y-sqlite/`**: Conexión a bases de datos relacionales mediante SQLite, creación de tablas, inserciones avanzadas con `executemany`, consultas parametrizadas, gestión de errores de integridad y operaciones CRUD completas.
-* **`Examenes-Y-Simulacros/`**: Casos prácticos integrales y exámenes prácticos de evaluación correspondientes a las diferentes evaluaciones del curso.
+## Units
 
-## 🛠️ Entorno y Tecnologías
+| Folder | Topics |
+| --- | --- |
+| `ut01-introduccion-a-python-y-tipos-de-datos/` | Basic syntax, variables, primitive data types, arithmetic operators, keyboard input and output (`input` and `print`), advanced string handling (slicing and methods) and exam exercises |
+| `ut02-estructuras-condicionales/` | Conditional flow control (`if`, `elif`, `else`) for logical decisions |
+| `ut03-colecciones-y-estructuras-de-datos/` | Theory, study guides and projects on collections (lists, tuples, sets and dictionaries), counting algorithms, data flows and projects such as *Fake News Detector*, *Social Media Analytics* and recommenders |
+| `ut04-programacion-orientada-a-objetos-y-modulos/` | Object-oriented programming: classes, constructors, attributes, methods, modules, packages and packaged projects (`proyecto-biblioteca`, `proyecto-tienda` and more) |
+| `ut05-operaciones-de-entrada-y-salida/` | Input and output operations and data processing |
+| `ut06-bases-de-datos-y-sqlite/` | Relational databases with SQLite: creating tables, bulk inserts with `executemany`, parameterised queries, integrity errors and full CRUD |
+| `examen-ra04-ra05-ra06/` | The practical exam for learning outcomes 4, 5 and 6: the brief (`examen-python-ra4-ra5-ra6.pdf`), the gym data files and both exercises (`ejercicio1.py`, `ejercicio2.py`) |
 
-* **Lenguaje:** Python
-* **Entorno de Desarrollo:** Visual Studio Code / PyCharm
-* **Bases de Datos:** SQLite / SQL
-* **Control de Versiones:** Git / GitHub / GitHub Desktop
+---
 
-## 👨‍💻 Autor
+## Stack
 
-* **Autor:** José Antonio Pastor Rivera (`joseantoniopastorrivera-dev`)
+| Area | Tools |
+| --- | --- |
+| Language | Python |
+| IDEs | Visual Studio Code, PyCharm |
+| Databases | SQLite, SQL |
+| Version control | Git, GitHub, GitHub Desktop |
+
+---
+
+## Maintainer
+
+| | Name | GitHub | Role |
+| --- | --- | --- | --- |
+| <img src="https://github.com/joseantoniopastorrivera-dev.png?size=120" width="60" height="60" alt="José Antonio Pastor Rivera"> | **José Antonio Pastor Rivera** | [@joseantoniopastorrivera-dev](https://github.com/joseantoniopastorrivera-dev) | Student |
