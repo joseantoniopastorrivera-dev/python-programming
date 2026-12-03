@@ -27,8 +27,10 @@ def transferir(origen, destino, importe):
         raise ValueError("El importe debe ser positivo")
     try:
         with con:  # Abre una transacción: commit al salir bien, rollback si hay excepción
-            con.execute("UPDATE cuentas SET saldo = saldo + ? WHERE iban = ?", (importe, destino))
-            cur = con.execute("UPDATE cuentas SET saldo = saldo - ? WHERE iban = ?", (importe, origen))
+            dest = con.execute("UPDATE cuentas SET saldo = saldo + ? WHERE iban = ?", (importe, destino))
+            if dest.rowcount == 0:
+                raise LookupError(f"La cuenta {destino} no existe")
+            cur =con.execute("UPDATE cuentas SET saldo = saldo - ? WHERE iban = ?", (importe, origen))
             if cur.rowcount == 0:
                 raise LookupError(f"La cuenta {origen} no existe")
             con.execute("INSERT INTO movimientos (origen, destino, importe) VALUES (?, ?, ?)",
@@ -50,6 +52,7 @@ if __name__ == "__main__":
     print("Ana -> Eva 200 €:", transferir("ES01", "ES03", 200))
     print("Luis -> Ana 150 €:", transferir("ES02", "ES01", 150))  # Luis solo tiene 100
     print("Cuenta inventada -> Ana 10 €:", transferir("ES99", "ES01", 10))
+    assert transferir("ES01", "ES99", 10) is False  # Destino inventado: no se pierde dinero
     print("Saldos finales:", saldos())
     print("Movimientos:", con.execute("SELECT origen, destino, importe FROM movimientos").fetchall())
 
