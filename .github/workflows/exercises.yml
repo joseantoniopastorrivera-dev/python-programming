@@ -1,0 +1,22 @@
+name: Exercises
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  python-exercises:
+    name: Run exercise scripts
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Run the self-checks and the stdin smoke tests
+        run: python .github/scripts/run_exercises.py
