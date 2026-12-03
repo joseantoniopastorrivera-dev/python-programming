@@ -22,9 +22,9 @@ else:
     if minutos <= 15:
         importe = 0
     elif minutos <= 120:
-        importe = minutos * 0.05
+        importe = (minutos - 15) * 0.05  # Los 15 minutos gratis no se cobran
     else:
-        importe = 120 * 0.05 + (minutos - 120) * 0.03
+        importe = (120 - 15) * 0.05 + (minutos - 120) * 0.03
     importe = min(importe, 20)  # min aplica el tope diario
 
     # Mostramos el resultado
