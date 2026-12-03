@@ -27,6 +27,8 @@ print(f"if/elif -> {calificacion}")
 
 # Versión con match: comparamos la parte entera con varios patrones
 match int(nota):
+    case _ if nota < 0 or nota > 10:  # Guarda: int() trunca (-0.5 -> 0, 10.5 -> 10), así que el rango va primero
+        texto = "Fuera de rango"
     case 0 | 1 | 2 | 3 | 4:  # | significa "o"
         texto = "Insuficiente"
     case 5:
