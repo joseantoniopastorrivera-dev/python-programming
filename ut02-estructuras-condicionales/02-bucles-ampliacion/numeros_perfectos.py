@@ -23,6 +23,8 @@ def suma_divisores(n):
 
 # Pedimos el número y lo clasificamos
 n = int(input("Número: "))
+while n < 1:  # Para 0 y negativos suma_divisores daría 1 y saldrían como "abundantes"
+    n = int(input("Debe ser un entero positivo. Número: "))
 divisores = [d for d in range(1, n) if n % d == 0]  # Comprensión de lista
 s = suma_divisores(n)
 tipo = "perfecto" if s == n else "abundante" if s > n else "deficiente"

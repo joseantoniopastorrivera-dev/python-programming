@@ -47,7 +47,12 @@ while True:
             continue
         resultado, signo = a / b, "/"
     else:
-        resultado, signo = a ** b, "^"
+        # 0 ** -1 lanza ZeroDivisionError y 10.0 ** 400 OverflowError: sin el try, el menú y el historial se perderían
+        try:
+            resultado, signo = a ** b, "^"
+        except (ZeroDivisionError, OverflowError) as e:
+            print(f"No se puede calcular la potencia: {e}")
+            continue
 
     texto = f"{a:g} {signo} {b:g} = {resultado:g}"
     historial.append(texto)
