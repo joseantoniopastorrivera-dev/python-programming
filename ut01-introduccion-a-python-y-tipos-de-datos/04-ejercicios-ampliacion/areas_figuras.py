@@ -21,6 +21,11 @@ print(f"Triángulo: área {base * altura / 2:.2f}")
 # Triángulo con tres lados: leemos los tres en una línea separados por espacios
 # split() trocea el texto y map(float, ...) convierte cada trozo en número
 a, b, c = map(float, input("Tres lados separados por espacios: ").split())
-s = (a + b + c) / 2
-area_heron = math.sqrt(s * (s - a) * (s - b) * (s - c))
-print(f"Triángulo de lados {a}, {b} y {c}: área {area_heron:.2f} (Herón)")
+# Desigualdad triangular: cada lado menor que la suma de los otros dos
+# (si no, s(s-a)(s-b)(s-c) sale negativo y math.sqrt lanza ValueError)
+if a + b > c and a + c > b and b + c > a:
+    s = (a + b + c) / 2
+    area_heron = math.sqrt(s * (s - a) * (s - b) * (s - c))
+    print(f"Triángulo de lados {a}, {b} y {c}: área {area_heron:.2f} (Herón)")
+else:
+    print(f"Con lados {a}, {b} y {c} no se puede formar un triángulo")
