@@ -33,6 +33,8 @@ class Inventario:
 
     def vender(self, codigo, cantidad):
         p = self._productos[codigo]  # Si el código no existe, Python lanza KeyError
+        if cantidad <= 0:  # Con -5 subiría el stock y bajarían los ingresos
+            raise ValueError(f"La cantidad debe ser positiva: {cantidad}")
         if cantidad > p.stock:
             raise StockInsuficiente(f"Solo quedan {p.stock} de {p.nombre}")
         p.stock -= cantidad
@@ -40,6 +42,8 @@ class Inventario:
         return cantidad * p.precio
 
     def reponer(self, codigo, cantidad):
+        if cantidad <= 0:  # Reponer en negativo sería vender sin cobrar
+            raise ValueError(f"La cantidad debe ser positiva: {cantidad}")
         self._productos[codigo].stock += cantidad
 
     def valor_total(self):
@@ -66,6 +70,10 @@ if __name__ == "__main__":
     except StockInsuficiente as e:
         print(f"Error esperado: {e}")
     inv.reponer("R1", 10)
+    try:
+        inv.vender("T1", -5)
+    except ValueError as e:
+        print(f"Error esperado: {e}")
 
     print(f"Ingresos: {inv.ingresos:.2f} €, bajo stock (<5): {inv.bajo_stock(5)}")
     print(f"¿Está T1? {'T1' in inv}  ¿Está X9? {'X9' in inv}")

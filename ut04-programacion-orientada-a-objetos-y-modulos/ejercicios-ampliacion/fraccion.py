@@ -35,6 +35,10 @@ class Fraccion:
         return Fraccion(self.num * otra.den, self.den * otra.num)
 
     def __eq__(self, otra):    # self == otra (están simplificadas, basta comparar los dos números)
+        if isinstance(otra, int):
+            otra = Fraccion(otra)  # Así Fraccion(4, 2) == 2 es True
+        elif not isinstance(otra, Fraccion):
+            return NotImplemented  # Python prueba entonces otra == self y, si no, da False
         return self.num == otra.num and self.den == otra.den
 
     def __float__(self):       # float(self)
@@ -58,6 +62,7 @@ if __name__ == "__main__":
     # Comprobaciones
     assert str(a) == "3/4" and str(b) == "-1/3"
     assert a + b == Fraccion(5, 12)
+    assert Fraccion(4, 2) == 2 and Fraccion(1, 2) != "1/2"
     assert Fraccion(1, 2) + Fraccion(1, 2) == Fraccion(1)
     try:
         Fraccion(1, 0)
