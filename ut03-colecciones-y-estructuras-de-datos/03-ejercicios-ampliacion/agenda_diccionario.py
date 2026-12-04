@@ -5,6 +5,12 @@
 # sin distinguir mayúsculas), modificar el teléfono, borrar, listar ordenado y salir.
 # Al añadir, comprueba que el teléfono tiene 9 cifras y que el nombre no existe ya.
 
+
+def telefono_valido(telefono):
+    """Comprobación compartida por añadir y modificar: 9 cifras."""
+    return len(telefono) == 9 and telefono.isdigit()
+
+
 # Empezamos con dos contactos de ejemplo
 agenda = {
     "Ana": {"telefono": "600111222", "email": "ana@correo.es"},
@@ -20,7 +26,7 @@ while True:
         telefono = input("Teléfono: ").strip()
         if nombre in agenda:  # in sobre un diccionario busca entre las claves
             print("Ya existe ese contacto")
-        elif len(telefono) != 9 or not telefono.isdigit():
+        elif not telefono_valido(telefono):
             print("El teléfono debe tener 9 cifras")
         else:
             agenda[nombre] = {"telefono": telefono, "email": input("Email: ").strip()}
@@ -37,8 +43,12 @@ while True:
     elif opcion == "3":
         nombre = input("Nombre: ").strip().title()
         if nombre in agenda:
-            agenda[nombre]["telefono"] = input("Nuevo teléfono: ").strip()  # Cambiamos el diccionario interno
-            print("Teléfono actualizado")
+            telefono = input("Nuevo teléfono: ").strip()
+            if telefono_valido(telefono):  # La misma comprobación que al añadir
+                agenda[nombre]["telefono"] = telefono  # Cambiamos el diccionario interno
+                print("Teléfono actualizado")
+            else:
+                print("El teléfono debe tener 9 cifras")
         else:
             print("No existe")
 
