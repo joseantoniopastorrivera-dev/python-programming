@@ -9,6 +9,8 @@ import statistics
 
 # Leemos la lista de números con una comprensión
 numeros = [float(x) for x in input("Números separados por espacios: ").split()]
+while not numeros:  # Con la lista vacía, la media dividiría entre cero
+    numeros = [float(x) for x in input("Escribe al menos un número: ").split()]
 
 # Media: suma entre cantidad
 media = sum(numeros) / len(numeros)

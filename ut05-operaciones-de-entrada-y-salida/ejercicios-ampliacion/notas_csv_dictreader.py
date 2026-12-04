@@ -15,6 +15,7 @@ Luis,4,5,3.5
 Eva,,8,9
 Hugo,6,7,diez
 Zoe,10,9.5,9
+Pepe,7
 """
 
 # Creamos una carpeta temporal para los dos ficheros
@@ -32,8 +33,8 @@ with open(ruta_entrada, encoding="utf-8", newline="") as f:
     for fila in lector:
         try:
             notas = [float(fila[a]) for a in asignaturas]
-        except ValueError:  # float("") y float("diez") lanzan ValueError
-            print(f"Fila saltada: {fila['alumno']} tiene notas vacías o no numéricas")
+        except (ValueError, TypeError):  # float("") y float("diez") dan ValueError; si faltan columnas, DictReader pone None y float(None) da TypeError
+            print(f"Fila saltada: {fila['alumno']} tiene notas vacías, incompletas o no numéricas")
             continue
         media = sum(notas) / len(notas)
         fila["media"] = f"{media:.2f}"
@@ -49,7 +50,9 @@ with open(ruta_salida, "w", encoding="utf-8", newline="") as f:
 # Mostramos el fichero generado y las medias por asignatura
 with open(ruta_salida, encoding="utf-8") as f:
     print(f.read())
-for a in asignaturas:
+if not validas:
+    print("No hay ninguna fila válida: no se pueden calcular medias")
+for a in asignaturas if validas else []:
     media_asig = sum(float(fila[a]) for fila in validas) / len(validas)
     print(f"Media de {a}: {media_asig:.2f}")
 

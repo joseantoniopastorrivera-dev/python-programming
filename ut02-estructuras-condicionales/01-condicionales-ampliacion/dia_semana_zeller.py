@@ -10,10 +10,16 @@
 # Importamos date para comprobar el resultado
 from datetime import date
 
-# Pedimos la fecha
-d = int(input("Día: "))
-m = int(input("Mes: "))
-a = int(input("Año: "))
+# Pedimos la fecha hasta que exista: con 31/2 Zeller daría un día y date() lanzaría ValueError al comprobar
+while True:
+    d = int(input("Día: "))
+    m = int(input("Mes: "))
+    a = int(input("Año: "))
+    try:
+        date(a, m, d)  # Solo la usamos para validar
+        break
+    except ValueError:
+        print("Esa fecha no existe, prueba otra")
 
 # Guardamos la fecha original para la comprobación
 d0, m0, a0 = d, m, a

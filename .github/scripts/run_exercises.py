@@ -38,7 +38,8 @@ def run(script, stdin_text):
 def main():
     scripts = sorted(Path(".").glob("ut*/*ampliacion*/*.py"))
     fixtures = {path.stem: path for path in STDIN_DIR.glob("*.txt")}
-    failures = []
+    failures = []  # Scripts that failed
+    orphans = []   # Fixtures that match no script
 
     for script in scripts:
         interactive = "input(" in script.read_text(encoding="utf-8")
@@ -62,11 +63,12 @@ def main():
 
     # A fixture left over means a script was renamed or removed.
     for name in fixtures:
-        failures.append(name)
+        orphans.append(name)
         print(f"FAIL {STDIN_DIR}/{name}.txt matches no script")
 
+    # Count only scripts here, so a leftover fixture cannot lower the passed total.
     print(f"{len(scripts) - len(failures)} of {len(scripts)} scripts passed")
-    return 1 if failures else 0
+    return 1 if failures or orphans else 0
 
 
 if __name__ == "__main__":
