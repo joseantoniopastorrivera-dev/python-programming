@@ -1,7 +1,9 @@
 # Programacion-Python (Programación, 1º DAM)
 
 ## Cómo trabajar conmigo
+
 Reglas comunes a todos mis repos (copia de mi `C:\dev\CLAUDE.md`, para que también las lean las sesiones en la nube). Soy estudiante de DAM en el IES Isidra de Guzmán.
+
 - En prácticas evaluables, resuélvelas completas (sin modo de pistas). Al terminar, crea junto a la entrega (en `docs/` si existe) un `guia-defensa-<practica>.md` para defenderla en clase, al estilo de la guía de DataStock. Las guías de defensa no se suben nunca a GitHub: cada repo tiene `guia-defensa-*.md` en su `.gitignore` (añádelo si falta).
 - Estructura de la guía de defensa: cómo usarla; cómo arrancar, ejecutar y ensayar sin estropear la entrega; qué pide el enunciado y dónde se cumple cada requisito; visión general (capas, flujo, decisiones de diseño a justificar); y por cada requisito: qué pide, dónde está, explicación línea a línea, cómo demostrarlo, errores típicos, preguntas de la profesora con su respuesta y 🔧 modificaciones en directo (el cambio que podrían pedir, con el código exacto y dónde va). Al final: casos prácticos «¿qué pasaría si…?», «corrige este error» (síntoma → causa → arreglo) y chuleta con plan de ensayo.
 - Si la tarea es grande, antes de tocar nada dime cómo lo harías (plan por pasos) y espera a que lo apruebe o lo corrija.
@@ -21,6 +23,7 @@ Reglas comunes a todos mis repos (copia de mi `C:\dev\CLAUDE.md`, para que tambi
 Ejercicios y proyectos de Python por unidad. Cada carpeta es independiente; no hay entorno común ni `requirements.txt`.
 
 ## Estructura
+
 - `ut01-introduccion-a-python-y-tipos-de-datos/` — cadenas, entrada, operadores, ejercicios de examen.
 - `ut02-estructuras-condicionales/`
 - `ut03-colecciones-y-estructuras-de-datos/` — teoría/guías y proyectos (Fake News Detector, Social Media Analytics…).
@@ -30,6 +33,7 @@ Ejercicios y proyectos de Python por unidad. Cada carpeta es independiente; no h
 - `examen-ra04-ra05-ra06/`
 
 ## Ejecutar
+
 - `python archivo.py` desde la carpeta del ejercicio (los proyectos usan imports relativos a su carpeta).
 - Solo librería estándar salvo que el ejercicio diga otra cosa.
 
