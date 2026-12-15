@@ -1,0 +1,60 @@
+ut01-introduccion-a-python-y-tipos-de-datos/04-ejercicios-ampliacion/invertir_cadena.py	reverses a string with slicing and with a loop
+ut01-introduccion-a-python-y-tipos-de-datos/04-ejercicios-ampliacion/contar_vocales.py	counts vowels, accented ones included
+ut01-introduccion-a-python-y-tipos-de-datos/04-ejercicios-ampliacion/palindromo.py	detects palindromes ignoring spaces and case
+ut01-introduccion-a-python-y-tipos-de-datos/04-ejercicios-ampliacion/letra_dni.py	computes and validates the control letter of a Spanish DNI
+ut01-introduccion-a-python-y-tipos-de-datos/04-ejercicios-ampliacion/a_segundos.py	converts hours, minutes and seconds into total seconds and back
+ut01-introduccion-a-python-y-tipos-de-datos/04-ejercicios-ampliacion/media_notas.py	averages three marks and rounds the result
+ut01-introduccion-a-python-y-tipos-de-datos/04-ejercicios-ampliacion/precio_con_iva.py	adds VAT to a price and formats it with two decimals
+ut01-introduccion-a-python-y-tipos-de-datos/04-ejercicios-ampliacion/division_y_resto.py	compares the //, % and divmod operators, negatives included
+ut01-introduccion-a-python-y-tipos-de-datos/04-ejercicios-ampliacion/area_circulo.py	computes a circle's area and perimeter with math.pi
+ut01-introduccion-a-python-y-tipos-de-datos/04-ejercicios-ampliacion/distancia_puntos.py	computes the distance between two points with math.dist
+ut01-introduccion-a-python-y-tipos-de-datos/04-ejercicios-ampliacion/millas_a_kilometros.py	converts miles to kilometres and back
+ut01-introduccion-a-python-y-tipos-de-datos/04-ejercicios-ampliacion/propina_cuenta.py	splits a restaurant bill with tip between several people
+ut01-introduccion-a-python-y-tipos-de-datos/04-ejercicios-ampliacion/nombre_usuario.py	builds a username from a full name with string methods
+ut01-introduccion-a-python-y-tipos-de-datos/04-ejercicios-ampliacion/contar_palabras.py	counts the words of a text with split
+ut01-introduccion-a-python-y-tipos-de-datos/04-ejercicios-ampliacion/cifrado_cesar.py	encrypts and decrypts text with the Caesar cipher using ord and chr
+ut02-estructuras-condicionales/01-condicionales-ampliacion/par_impar.py	classifies numbers as even or odd, negatives included
+ut02-estructuras-condicionales/01-condicionales-ampliacion/mayor_de_tres.py	finds the largest of three numbers with if-elif and with max
+ut02-estructuras-condicionales/01-condicionales-ampliacion/signo_numero.py	classifies a number as positive, negative or zero
+ut02-estructuras-condicionales/01-condicionales-ampliacion/descuento_compra.py	applies a discount that depends on the purchase amount
+ut02-estructuras-condicionales/01-condicionales-ampliacion/es_vocal.py	checks whether a character is a vowel with the in operator
+ut02-estructuras-condicionales/01-condicionales-ampliacion/tipo_caracter.py	classifies a character as letter, digit, space or symbol
+ut02-estructuras-condicionales/01-condicionales-ampliacion/edad_categoria.py	maps an age to its category with chained comparisons
+ut02-estructuras-condicionales/01-condicionales-ampliacion/cuadrante_punto.py	finds the quadrant of a point or the axis it lies on
+ut02-estructuras-condicionales/01-condicionales-ampliacion/tarifa_envio.py	computes a shipping cost by weight and destination
+ut02-estructuras-condicionales/01-condicionales-ampliacion/multa_velocidad.py	computes a speeding fine and penalty points by how far over the limit a driver goes
+ut02-estructuras-condicionales/02-bucles-ampliacion/factorial.py	computes factorials with a for loop and checks them against math.factorial
+ut02-estructuras-condicionales/02-bucles-ampliacion/suma_digitos.py	adds the digits of a number arithmetically and with str
+ut02-estructuras-condicionales/02-bucles-ampliacion/capicua_numero.py	detects palindromic numbers by reversing their digits with a loop
+ut02-estructuras-condicionales/02-bucles-ampliacion/mcd_euclides.py	computes the greatest common divisor and least common multiple with Euclid's algorithm
+ut02-estructuras-condicionales/02-bucles-ampliacion/potencia_rapida.py	computes powers by repeated squaring
+ut02-estructuras-condicionales/02-bucles-ampliacion/decimal_a_binario.py	converts decimal numbers to binary with repeated division by 2
+ut02-estructuras-condicionales/02-bucles-ampliacion/binario_a_decimal.py	converts binary strings to decimal and checks the result against int with base 2
+ut02-estructuras-condicionales/02-bucles-ampliacion/numeros_armstrong.py	finds Armstrong numbers, equal to the sum of their digits raised to their length
+ut02-estructuras-condicionales/02-bucles-ampliacion/collatz.py	generates Collatz sequences and finds the longest below 1000
+ut02-estructuras-condicionales/02-bucles-ampliacion/numeros_triangulares.py	generates triangular numbers and checks them against the n(n+1)/2 formula
+ut02-estructuras-condicionales/02-bucles-ampliacion/cuadrados_perfectos.py	detects perfect squares with math.isqrt and with a loop
+ut02-estructuras-condicionales/02-bucles-ampliacion/numeros_harshad.py	finds Harshad numbers, divisible by the sum of their digits
+ut02-estructuras-condicionales/02-bucles-ampliacion/numero_invertido.py	reverses the digits of numbers and finds those that are multiples of their reverse
+ut02-estructuras-condicionales/02-bucles-ampliacion/serie_armonica.py	finds how many terms of the harmonic series exceed a target
+ut02-estructuras-condicionales/02-bucles-ampliacion/multiplos_tres_cinco.py	adds the multiples of 3 or 5 below a limit
+ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/segundo_mayor.py	finds the second largest distinct value of a list
+ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/rotar_lista.py	rotates a list k positions with slicing
+ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/aplanar_lista.py	flattens a list of lists with a loop and with a comprehension
+ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/contar_caracteres.py	counts characters with a dictionary and with collections.Counter
+ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/invertir_diccionario.py	swaps the keys and values of a dictionary, grouping repeated values
+ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/agrupar_por_longitud.py	groups words by their length in a dictionary
+ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/interseccion_listas.py	finds the common elements of two lists keeping the order of the first
+ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/mover_ceros.py	moves the zeros of a list to the end keeping the order of the rest
+ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/pares_suma.py	finds the pairs of a list that add up to a target with a set
+ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/anagramas.py	groups anagrams using their sorted letters as the dictionary key
+ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/palabra_mas_larga.py	finds the longest word of a sentence with max and key
+ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/compresion_rle.py	compresses and decompresses text with run-length encoding using itertools.groupby
+ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/suma_matrices.py	adds two matrices with nested comprehensions and zip
+ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/diagonal_matriz.py	adds both diagonals of a square matrix without counting the centre twice
+ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/notas_aprobados.py	filters and averages student marks with dictionary comprehensions
+ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/top_ventas.py	ranks products by sales with sorted and a key function
+ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/zip_diccionario.py	builds a dictionary from two lists with zip and dict
+ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/contar_pares_impares.py	splits a list into even and odd numbers and counts them
+ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/histograma_texto.py	draws a text histogram of word lengths with string repetition
+ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/fusionar_diccionarios.py	merges dictionaries adding up the values of shared keys
