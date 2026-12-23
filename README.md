@@ -52,10 +52,10 @@ Every unit has an extension folder with short, self-checking scripts:
 
 | Folder | Scripts |
 | --- | --- |
-| `ut01-introduccion-a-python-y-tipos-de-datos/04-ejercicios-ampliacion/` | 8 |
-| `ut02-estructuras-condicionales/01-condicionales-ampliacion/` | 8 |
-| `ut02-estructuras-condicionales/02-bucles-ampliacion/` | 7 |
-| `ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/` | 8 |
+| `ut01-introduccion-a-python-y-tipos-de-datos/04-ejercicios-ampliacion/` | 23 |
+| `ut02-estructuras-condicionales/01-condicionales-ampliacion/` | 18 |
+| `ut02-estructuras-condicionales/02-bucles-ampliacion/` | 22 |
+| `ut03-colecciones-y-estructuras-de-datos/03-ejercicios-ampliacion/` | 28 |
 | `ut04-programacion-orientada-a-objetos-y-modulos/ejercicios-ampliacion/` | 7 |
 | `ut05-operaciones-de-entrada-y-salida/ejercicios-ampliacion/` | 4 |
 | `ut06-bases-de-datos-y-sqlite/ejercicios-ampliacion/` | 3 |
@@ -70,7 +70,7 @@ Scripts without `input()` end with asserts and print `Todas las comprobaciones c
 
 | Workflow | What it checks |
 | --- | --- |
-| `Exercises` | Runs all 45 extension scripts with Python 3.13: the asserts must pass and the interactive scripts must exit with code 0 |
+| `Exercises` | Runs all 105 extension scripts with Python 3.13: the asserts must pass and the interactive scripts must exit with code 0 |
 | `Markdown lint` | Lints every Markdown file with `markdownlint-cli2` |
 
 Run the same exercise check locally from the repository root:
